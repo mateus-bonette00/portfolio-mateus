@@ -2,12 +2,12 @@ import { getCurrentLocale } from '../i18n/routes'
 
 const RESUME_ASSETS = {
   'pt-BR': {
-    path: '/Mateus_Bonette_Curriculo.pdf',
-    filename: 'Mateus_Bonette_Curriculo.pdf',
+    path: '/Curriculo_Mateus_Bonette_AI_Engineer-PT-BR.pdf',
+    filename: 'Curriculo_Mateus_Bonette_AI_Engineer-PT-BR.pdf',
   },
   en: {
-    path: '/Mateus_Bonette_Resume_EN.pdf',
-    filename: 'Mateus_Bonette_Resume_EN.pdf',
+    path: '/Resume_Mateus_Bonette_AI_Engineer-EN.pdf',
+    filename: 'Resume_Mateus_Bonette_AI_Engineer-EN.pdf',
   },
 } as const
 
